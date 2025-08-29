@@ -38,6 +38,4 @@ Data sample: CSV files for the raw sales data
 
 Tests: Schema tests and data validation tests
 
-README.md: Documentation with setup instructions, project goals, and usage instructions
-
 Profiles.yml: Configuration to connect dbt to Snowflake
